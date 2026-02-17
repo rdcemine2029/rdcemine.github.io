@@ -1,0 +1,105 @@
+:root {
+  --gold: #fbc531;
+  --blue: #3498db;
+}
+
+body, html {
+  margin: 0;
+  height: 100%;
+  background: #000;
+  color: #fff;
+  font-family: 'Kavoon', cursive;
+  overflow: hidden;
+}
+
+#app { display: flex; flex-direction: column; height: 100vh; }
+
+#news-bar { background: #111; border-bottom: 2px solid #333; padding: 10px; color: var(--gold); }
+
+#main-content { display: flex; flex: 1; }
+
+#game-area {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle, #1a2a3a, #000);
+  position: relative;
+  border-right: 3px solid var(--gold);
+}
+#kid-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 500px;
+  background-image: url('https://i.ibb.co/ZzwStgR8/2f5a3bdd2b36a8efeed7b755ba686429.jpg'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.4; 
+  z-index: 1;
+}
+
+#header-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 10;
+}
+
+.stat-box .value {
+  font-size: 40px;
+  text-shadow: 0 0 10px var(--gold);
+}
+
+#click-canvas {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#hands-group {
+  display: flex;
+  gap: 50px;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.hand-sign {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.1s ease;
+}
+
+.real-hand-img { width: 200px; filter: drop-shadow(0 0 15px var(--gold)); }
+
+.digit { font-size: 100px; color: var(--gold); margin-top: -50px; }
+
+#sidebar { flex: 1; background: #121212; display: flex; flex-direction: column; padding: 15px; }
+
+.tabs button { padding: 10px; font-family: 'Kavoon'; cursor: pointer; background: #222; color: white; border: 1px solid #444; }
+
+.tab-content { display: none; flex-direction: column; height: 100%; }
+
+.tab-content.active { display: flex; }
+
+.shop-item { width: 100%; display: flex; margin-bottom: 10px; padding: 10px; background: #222; color: #fff; border: 1px solid #444; font-family: 'Kavoon'; cursor: pointer; text-align: left; }
+
+.shop-item:disabled { opacity: 0.3; }
+
+#progress-container { height: 30px; background: #111; margin-top: auto; }
+
+#progress-bar { height: 100%; width: 0%; background: var(--gold); }
+
+#fever-btn { margin-top: auto; padding: 15px; background: var(--gold); font-family: 'Kavoon'; cursor: pointer; border: none; }
+
+@keyframes shake {
+  0% { transform: translate(1px, 1px); }
+  50% { transform: translate(-2px, -2px); }
+  100% { transform: translate(1px, 1px); }
+}

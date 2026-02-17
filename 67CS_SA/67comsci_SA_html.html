@@ -1,0 +1,96 @@
+<link href="https://fonts.googleapis.com/css2?family=Kavoon&display=swap" rel="stylesheet">
+
+<head>
+    <link rel="stylesheet" href="67comsci_SA_css.css">
+    <script src="67comsci_SA_java.js" defer></script>
+  </head>
+  
+<div id="app">
+  <div id="news-bar">
+    <marquee id="news-text">LOG: IT'S 2067, AND INSTEAD OF COOKIE CLICKER, IT'S 67 CLICKER</marquee>
+  </div>
+
+  <div id="main-content">
+    <section id="game-area">
+      <div id="header-stats">
+        <div class="stat-box">
+          <span class="label">TOTAL 67s:</span>
+          <span id="score-val">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">RATE:</span>
+          <span id="cps-val">0</span>/s
+        </div>
+      </div>
+
+      <div id="click-canvas">
+        <div id="ritual-container">
+          <div id="kid-bg"></div>
+          
+          <div class="glow-aura"></div>
+          <div id="hands-group">
+            <div class="hand-sign" id="hand-left">
+              <img src="https://i.ibb.co/vvThRznC/c36edce59248d0d74669c7a59a44e0c6.jpg" class="real-hand-img" alt="6">
+              <span class="digit">6</span>
+            </div>
+            <div class="hand-sign" id="hand-right">
+              <img src="https://i.ibb.co/fYTfyBL7/c36edce59248d0d74669c7a59a44e0c6.jpg
+" class="real-hand-img" alt="7">
+              <span class="digit">7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="progress-container">
+        <div id="progress-bar"></div>
+        <div class="progress-label">EXPERIMENT STABILITY</div>
+      </div>
+    </section>
+
+    <aside id="sidebar">
+      <div class="tabs">
+        <button onclick="showTab('shop')">SHOP</button>
+        <button onclick="showTab('achievements')">LOGS</button>
+        <button onclick="showTab('about')">AUTHORS</button>
+      </div>
+
+      <div id="shop" class="tab-content active">
+        <div class="shop-header">Balance: <span id="shop-balance">0</span></div>
+        <div id="shop-items">
+          <button class="shop-item" id="btn-cursor" onclick="buyItem('cursor', 1)">
+            <span class="s-icon">🙂</span>
+            <div class="s-text"><b>NOOB</b><br>Cost: <span id="c-cursor">15</span></div>
+          </button>
+          <button class="shop-item" id="btn-factory" onclick="buyItem('factory', 8)">
+            <span class="s-icon">😃</span>
+            <div class="s-text"><b>PRO</b><br>Cost: <span id="c-factory">100</span></div>
+          </button>
+          <button class="shop-item" id="btn-assistant" onclick="buyItem('assistant', 25)">
+            <span class="s-icon">😎</span>
+            <div class="s-text"><b>HACKER</b><br>Cost: <span id="c-assistant">500</span></div>
+          </button>
+        </div>
+      </div>
+
+      <div id="achievements" class="tab-content">
+        <div id="achievements-list">
+          <div class="ach-row"><span>System Online</span><div class="badge">LOG</div></div>
+        </div>
+      </div>
+
+      <div id="about" class="tab-content">
+        <div class="about-card">
+          <h3>THE AUTHORS</h3>
+          <p><b>Jerielle Sofia Mozo</b></p>
+          <p><b>Cassandra Louise Perez</b></p>
+          <p><b>Ria Li Anne Cemine</b></p>
+          <hr>
+          <p> 9-Pinatubo</p>
+        </div>
+      </div>
+
+      <button id="fever-btn" onclick="triggerOverdrive()">OVERDRIVE (1k)</button>
+    </aside>
+  </div>
+</div>
